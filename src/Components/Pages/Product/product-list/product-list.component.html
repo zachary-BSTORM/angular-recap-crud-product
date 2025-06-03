@@ -1,0 +1,13 @@
+<h1>Products</h1>
+
+<div *ngIf="isAdmin()">
+    <button (click)="add()">Add</button>
+</div>
+
+<div *ngFor="let p of listProducts">
+    <p>{{p.name}}</p>
+    <p>{{p.price}}</p>
+    <p>{{p.description}}</p>
+    <img [src]="p.imageUrl" alt="" width="200">
+    <button (click)="details(p.id)">Details</button>
+</div>

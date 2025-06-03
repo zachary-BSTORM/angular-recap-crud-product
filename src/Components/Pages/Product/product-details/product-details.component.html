@@ -1,0 +1,11 @@
+<h1>Details</h1>
+
+<div *ngIf="product">
+    <div>
+        <h2>{{ product.name }}</h2>
+        <p>{{ product.description }}</p>
+        <p>Price: {{ product.price }}</p>
+        <img [src]="product.imageUrl" [alt]="product.name" width="200">
+        <button (click)="update(product.id)">Update</button>
+    </div>
+</div>

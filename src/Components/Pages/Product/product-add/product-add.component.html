@@ -1,0 +1,28 @@
+<div>
+    <div>
+        <label for="">Name</label>
+        <input type="text" [(ngModel)]="product.name">
+    </div>
+
+    <div>
+        <label for="">Description</label>
+        <input type="text" [(ngModel)]="product.description">
+    </div>
+
+        <div>
+        <label for="">Price</label>
+        <input type="number" [(ngModel)]="product.price">
+    </div>
+
+    <div>
+        <label for="">Image</label>
+        <input type="text" [(ngModel)]="product.imageUrl">
+
+        <div *ngIf="product.imageUrl">
+            <img [src]="product.imageUrl" [alt]="product.name" width="200">
+        </div>
+
+    </div>
+    <button (click)="add()">Add</button>
+
+</div>
