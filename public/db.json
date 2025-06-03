@@ -6,6 +6,31 @@
       "email": "mail@mail.com",
       "password": "test1234",
       "role": "admin"
+    },
+    {
+      "id": "bb47",
+      "email": "mail@mail.com",
+      "password": "test1234"
+    },
+    {
+      "id": "4bb4",
+      "email": "mail@mail.com",
+      "password": "test1234"
+    },
+    {
+      "id": "da51",
+      "email": "mail@mail.com",
+      "password": "test1234"
+    },
+    {
+      "id": "d31b",
+      "email": "mail@mail.com",
+      "password": "test1234"
+    },
+    {
+      "id": "1cc7",
+      "email": "mail@mail.com",
+      "password": "test1234"
     }
   ],
   "products": [
